@@ -1,6 +1,6 @@
 ### SOURCE:
  * [github_api__examples/](https://github.com/gil9red/SimplePyScripts/blob/53f23ca6394ad53545f6f83ab52eb3d6a1ba68f6/github_api__examples)
- * [grouple_co/](https://github.com/gil9red/SimplePyScripts/blob/c551ea40e3715a939bf36a3f575821ce5b79756f/html_parsing/grouple_co/)
+ * [grouple_co/](https://github.com/gil9red/SimplePyScripts/blob/11c8dc9be196c3966082e82286f53f14ce83f16a/html_parsing/grouple_co)
  * [jut_su/](https://github.com/gil9red/SimplePyScripts/tree/0cfa47d91c95354ab3683eed24da8b4a093c2db7/html_parsing/jut_su)
  * [litres_ru/get_books_by_author.py](https://github.com/gil9red/SimplePyScripts/blob/296f8977c209c412cbf8beff060ab03e165da35e/html_parsing/litres_ru/get_books_by_author.py)
  * [mangalib_me/get_chapters.py](https://github.com/gil9red/SimplePyScripts/blob/fd1adc3dd5df1a52f23dd6f33ef938c7c9e000bb/html_parsing/mangalib_me/get_chapters.py)
